@@ -1,0 +1,1 @@
+See [Memo \#38](Media:On_XAUI_Synchronisation.pdf "wikilink").

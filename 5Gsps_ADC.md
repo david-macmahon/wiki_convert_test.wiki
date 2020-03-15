@@ -1,0 +1,1 @@
+1.  REDIRECT [ADC1x5000-8](ADC1x5000-8 "wikilink")

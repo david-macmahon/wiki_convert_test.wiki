@@ -1,0 +1,2 @@
+  - [FRB_Parameters_wiki](Media:Parameters.pdf "wikilink")
+  - [FRB_Parameters_Google](https://drive.google.com/file/d/1SxNHAKIZlm1Rbm6l4HAQCFOAuY6rQa7H/view?usp=sharing)
