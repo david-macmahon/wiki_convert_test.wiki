@@ -1,0 +1,1 @@
+1.  REDIRECT [Ten GbE](Ten_GbE "wikilink")
