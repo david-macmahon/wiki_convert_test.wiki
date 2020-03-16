@@ -8,7 +8,7 @@ digital conversion needs. They are available in
 Provided your chip is is HMCAD1511 and you’re using a SNAP board,
 naturally.
 
-![term.png](term.png "term.png")
+![Term.png](Term.png "Term.png")
 
 You’re sitting at your computer: palms sweaty, heart beat elevated,
 mouth getting drier by the second. How in the world do you use these
@@ -19,7 +19,7 @@ Python argsparse is here to help. Try:
 
 **python adc16_init.py -h**
 
-![termhelp.png](termhelp.png "termhelp.png")
+![Termhelp.png](Termhelp.png "Termhelp.png")
 
 This shows a usage example along with some sweet options. Note that the
 demux mode option is not really optional. Knowing which demux mode you
@@ -30,7 +30,7 @@ demux mode is vital to calibration success. Say you’re about to
 calibrate the ADC chips and just have the clocking signal plugged in,
 what demux mode should you pass to the adc16_init.py script?
 
-![demuxtable.png](demuxtable.png "demuxtable.png")
+![Demuxtable.png](Demuxtable.png "Demuxtable.png")
 
   - This value is specified as 1GHz in the ADC (HMCAD1511) data sheet
     but we noticed that chip B malfunctions at that rate but will work

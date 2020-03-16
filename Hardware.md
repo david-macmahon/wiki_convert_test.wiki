@@ -9,7 +9,7 @@ bulk of the signal processing.
 
 Currently available CASPER-supported FPGA boards are shown in the matrix
 below. This support matrix is subject to change over time.
-![hw-matrix.png](hw-matrix.png "hw-matrix.png")
+![Hw-matrix.png](Hw-matrix.png "Hw-matrix.png")
 
 For information about acquiring CASPER hardware, click
 [here](How_to_acquire_CASPER_hardware "wikilink").

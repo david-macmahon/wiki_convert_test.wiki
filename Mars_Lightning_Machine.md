@@ -225,7 +225,7 @@ Ex: 1 millisecond period -\> 8 MB/sec
 
 Diagram of original IBOB design:
 
-![kurt_spec.png‎](kurt_spec.png‎ "kurt_spec.png‎")
+![Kurt_spec.png‎](Kurt_spec.png‎ "Kurt_spec.png‎")
 
 # [Background](Mars_Lightning_Machine_Background "wikilink")
 

@@ -1,4 +1,4 @@
-![bee2.jpg](bee2.jpg "bee2.jpg")
+![Bee2.jpg](Bee2.jpg "Bee2.jpg")
 
 The BEE2 (**B**erkeley **E**mulation **E**gine) is the current CASPER
 workhorse signal processing platform.

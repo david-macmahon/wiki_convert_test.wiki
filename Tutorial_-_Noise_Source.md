@@ -67,7 +67,7 @@ variables with a periodicity of 2<sup>n</sup> – 1, where n is the order
 of the polynomial. An example of x<sup>4</sup> + x<sup>3</sup> + 1
 polynomial using LFSR is shown in the figure below -
 
-![lfsr_example.png](lfsr_example.png "lfsr_example.png")
+![Lfsr_example.png](Lfsr_example.png "Lfsr_example.png")
 
 The polynomial has to be chosen from the set of maximal length
 sequences, similar to ones used for generation of PN sequences in CDMA
@@ -96,7 +96,7 @@ new .mdl file and start the design with an LFSR.
 Add a register from the library. Double click the register and select
 the synchronous reset port option.
 
-![lfsr_sync_reset.png](lfsr_sync_reset.png "lfsr_sync_reset.png")
+![Lfsr_sync_reset.png](Lfsr_sync_reset.png "Lfsr_sync_reset.png")
 
 ## Creating a module for register bank
 
@@ -132,21 +132,21 @@ add XORing logic. Add an Expression block from the Xilinx library and
 double click to change the expression to a ^ b. Keep the output type to
 “Full”.
 
-![ns_tut_xor_block.png](ns_tut_xor_block.png "ns_tut_xor_block.png")
+![Ns_tut_xor_block.png](Ns_tut_xor_block.png "Ns_tut_xor_block.png")
 
 Using the expression blocks, create a structure for the LSB of the
 output as shown in the figure below.
 
-![ns_tut_xor_lsb.png](ns_tut_xor_lsb.png "ns_tut_xor_lsb.png")
+![Ns_tut_xor_lsb.png](Ns_tut_xor_lsb.png "Ns_tut_xor_lsb.png")
 
 Similarly, repeat it for all the other outputs as shown in figure below.
 
-![ns_tut_xor_dup.png](ns_tut_xor_dup.png "ns_tut_xor_dup.png")
+![Ns_tut_xor_dup.png](Ns_tut_xor_dup.png "Ns_tut_xor_dup.png")
 
 Concatenate the bits to get 4-bit output and also provide an input port
 for reset.
 
-![ns_tut_concat_op.png](ns_tut_concat_op.png "ns_tut_concat_op.png")
+![Ns_tut_concat_op.png](Ns_tut_concat_op.png "Ns_tut_concat_op.png")
 
 ## Creating subsystem for LFSR
 
@@ -186,7 +186,7 @@ Right click the subsystem block and select 'Look Under Mask'. Double
 click the register block, starting from the top, and add the Initial
 value from s1 to s18 respectively in all the registers.
 
-![ns_tut_reg_add.png](ns_tut_reg_add.png "ns_tut_reg_add.png")
+![Ns_tut_reg_add.png](Ns_tut_reg_add.png "Ns_tut_reg_add.png")
 
 We have one noise source ready. In order to check the probability
 distribution of this source, we will first have to pass a seed from the
@@ -202,13 +202,13 @@ might propagate\!
 Take the LFSR block you have made and duplicate it till there are a
 total of 14 LFSR blocks. This should look like the figure below:
 
-![lfsr_bank.png](lfsr_bank.png "lfsr_bank.png")
+![Lfsr_bank.png](Lfsr_bank.png "Lfsr_bank.png")
 
 ## Adder Tree
 
 Construct the Adder tree as shown in figure:
 
-![adder_tree.png](adder_tree.png "adder_tree.png")
+![Adder_tree.png](Adder_tree.png "Adder_tree.png")
 
 As the input to the adder tree is Unsigned 4_0, the set the Output Type
 of the first stage of the adder should be Unsigned 5_0. The subsequent
@@ -235,7 +235,7 @@ then click Create Subsystem. As explained earlier, right click the
 subsystem and go to 'Mask Subsytem'. Add new field and add the details
 as shown in figure below –
 
-![ns_tut_mask_top.png](ns_tut_mask_top.png "ns_tut_mask_top.png")
+![Ns_tut_mask_top.png](Ns_tut_mask_top.png "Ns_tut_mask_top.png")
 
 Fill in the prompt parameter with Seed 1 to Seed 14 and variable
 parameter with seed1 to seed14. Enter the Subsystem and label LSFR's
@@ -265,7 +265,7 @@ rising-edge detector block. Also add the ROACH XSG Core Config (Setting:
 Clock pin location d7) and System Generator tokens (Setting:
 ROACH:sx95t,sys_clk, Sample Period-1, XST).
 
-![main.png](main.png "main.png")
+![Main.png](Main.png "Main.png")
 
 # Compiling the design
 
@@ -304,7 +304,7 @@ On the running above script, for a single noise source, a window showing
 the histogram of uniform distribution would appear as shown in the
 figure below -
 
-![gaussian_pdf_dns.png](gaussian_pdf_dns.png "gaussian_pdf_dns.png")
+![Gaussian_pdf_dns.png](Gaussian_pdf_dns.png "Gaussian_pdf_dns.png")
 
 # Editing python script to understand the CLT
 
@@ -326,7 +326,7 @@ For a single noise source (mux_sel set to 0), a window showing the
 histogram of uniform distribution would appear as shown in the figure
 below:
 
-![uniform_dist_dns.png](uniform_dist_dns.png "uniform_dist_dns.png")
+![Uniform_dist_dns.png](Uniform_dist_dns.png "Uniform_dist_dns.png")
 
 The output after adding two LFSRs (mux_sel set to 1) (uniform number
 generators) should be as shown in the figure:

@@ -110,7 +110,7 @@ initially, and one to reset the user logic which may be used more often
 to restart the user part of the system. Construct reset circuitry as
 shown below.
 
-![reset_block.jpg](reset_block.jpg "reset_block.jpg")
+![Reset_block.jpg](Reset_block.jpg "Reset_block.jpg")
 
 ### Add a software register
 
@@ -235,7 +235,7 @@ of data as before. In simulation this allows us to limit the data rate
 to 50/200 \* 200MHz = 50MHz. Using these values in actual hardware would
 limit the data rate to (50/(8/10\*156.25)) = 4Gbps.
 
-![counter_jbo.png](counter_jbo.png "counter_jbo.png")
+![Counter_jbo.png](Counter_jbo.png "Counter_jbo.png")
 
 ## Finalise logic including counter to be used as data
 
@@ -251,7 +251,7 @@ frame of data using the IP address and port number specified.
 To limit verbosity, major concepts and specific blocks of Tutorial 2
 will be discussed in the following pages.
 
-![centre](full_logic_jbo.png "centre")
+![Centre](Full_logic_jbo.png "Centre")
 
 ## Receive blocks and logic
 
@@ -278,7 +278,7 @@ supporting capture of 64-bit data. In this example, bram_oob along with
 the data path supplying it have been added to allow the capture of
 status information associated with the data.
 
-![buffers_jbo.png](buffers_jbo.png "buffers_jbo.png")
+![Buffers_jbo.png](Buffers_jbo.png "Buffers_jbo.png")
 
 The ctrl register in a snap block allows control of the capture. The
 least significant bit enables the capture. Writing a rising edge to this

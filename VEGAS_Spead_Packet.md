@@ -90,7 +90,7 @@ HEAP offset + Packet payload length. Each of the item descriptors has:
 
 • Spectrum data with a variable length.
 
-![spead_packet_v1.png](spead_packet_v1.png "spead_packet_v1.png")
+![Spead_packet_v1.png](Spead_packet_v1.png "Spead_packet_v1.png")
 
 More information on how the spectra are packed into the packet payload
 can be found here:

@@ -23,7 +23,7 @@ blocks using python function calls to these primitives.
   -
 ## Primitives
 
-![primitive.png](primitive.png "primitive.png")
+![Primitive.png](Primitive.png "Primitive.png")
 
 The Primitives will have the option to instantiate Xilinx or Altera
 primitives or our parameterized ones. There will also be options to

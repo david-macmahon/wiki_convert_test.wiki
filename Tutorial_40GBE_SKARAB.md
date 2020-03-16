@@ -121,7 +121,7 @@ clock cycle. The buffer can accept a payload of up to 8192 bytes. Once
 all the date we require is in the payload buffer we toggle the
 tx_end_of_frame signal to send the packet into the ether.
 
-![tx_40gbe.png](tx_40gbe.png "tx_40gbe.png")
+![Tx_40gbe.png](Tx_40gbe.png "Tx_40gbe.png")
 
 As a method of debugging, the transmit side also as some snap blocks
 which can capture data as it is sent to the core. The snap block is a

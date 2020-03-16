@@ -31,7 +31,7 @@ interference (RFI) signal, the leakage can drown out astronomical
 signals of interest in the nearby bins. This effect is shown in Figure 1
 and is described in more detail in the following section.
 
-![memo_pfb_leakage.png](memo_pfb_leakage.png "memo_pfb_leakage.png")
+![Memo_pfb_leakage.png](Memo_pfb_leakage.png "Memo_pfb_leakage.png")
 
 DFT scalloping loss is the loss in energy between frequency bin centres
 due to the non-flat nature of the single-bin frequency response.
@@ -100,14 +100,14 @@ less leakage. This method is presented graphically in Figure 3.
 The weighting/windowing can be thought of as a filtering process in
 which the elements of the window function are the filter coefficients.
 Mathematically, this process is given by
-![memo_pfb_eq_2.png](memo_pfb_eq_2.png "memo_pfb_eq_2.png") where the
+![Memo_pfb_eq_2.png](Memo_pfb_eq_2.png "Memo_pfb_eq_2.png") where the
 sub-filter coefficients *h(n + pN)* correspond to what are called
 *P*-tap 'polyphase sub-filters'. The *N* such polyphase sub-filters that
 make up this operation, together with the following DFT stage, are
 collectively called a 'polyphase filter bank' ('PFB'). A realization of
 this filter bank is shown in Figure 4.
 
-![memo_pfb_pfb.png](memo_pfb_pfb.png "memo_pfb_pfb.png")
+![Memo_pfb_pfb.png](Memo_pfb_pfb.png "Memo_pfb_pfb.png")
 
 Since *h(n+ pN)* is a decimated-by-*N* version of *h(n)*, if the
 original filter has a pass-band width of *f<sub>s</sub> / N*, each

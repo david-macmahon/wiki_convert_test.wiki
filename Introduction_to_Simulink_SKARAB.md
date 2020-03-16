@@ -83,7 +83,7 @@ Add a System generator block from the Xilinx library by locating the
 <i>Xilinx Blockset</i> library's <i>Basic Elements</i> subsection and
 dragging a <i>System Generator</i> token onto your new file.
 
-![sysgen_select.png](sysgen_select.png "sysgen_select.png")
+![Sysgen_select.png](Sysgen_select.png "Sysgen_select.png")
 
 Do not configure it directly, but rather add a <i>SKARAB</i> Yellow
 block from the <i>CASPER XPS System Blockset</i> library to do this for
@@ -139,11 +139,11 @@ Peralex faceplate).
 Add a counter to your design by navigating to Xilinx Blockset -\> Basic
 Elements -\> Counter and dragging it onto your model.
 
-![counter_select.png](counter_select.png "counter_select.png")
+![Counter_select.png](Counter_select.png "Counter_select.png")
 
 Double-click it and set it for free running, 27 bits, unsigned.
 
-![counter_params.png](counter_params.png "counter_params.png")
+![Counter_params.png](Counter_params.png "Counter_params.png")
 
 ### Add a slice block to select out the msb
 
@@ -152,7 +152,7 @@ bit](http://en.wikipedia.org/wiki/Most_significant_bit) (msb) of the
 counter. We do this using a slice block, which Xilinx provides. Xilinx
 Blockset -\> Basic Elements -\> Slice.
 
-![slice_select.png](slice_select.png "slice_select.png")
+![Slice_select.png](Slice_select.png "Slice_select.png")
 
 Double-click on the newly added slice block. There are multiple ways to
 select which bit(s) you want. In this case, it is simplest to index from
@@ -163,24 +163,24 @@ width and offset, or two bit locations.
 
 Set it for 1 bit wide with offset from top bit at zero.
 
-![slice_params.png](slice_params.png "slice_params.png")
+![Slice_params.png](Slice_params.png "Slice_params.png")
 
 ### Add a GPIO block
 
 From: CASPER XPS library -\> gpio.
 
-![gpio_select.png](gpio_select.png "gpio_select.png")
+![Gpio_select.png](Gpio_select.png "Gpio_select.png")
 
 Set it to use ROACH2's LED bank as output. Set the data type to Boolean
 and the bitwidth to 1 and the GPIO bit index 0 (the first LED).
 
-![gpio_params_r2.png](gpio_params_r2.png "gpio_params_r2.png")
+![Gpio_params_r2.png](Gpio_params_r2.png "Gpio_params_r2.png")
 
 ### Add a terminator
 
 To prevent warnings (from MATLAB & Simulink) about unconnected outputs,
 terminate all unused outputs using a *Terminator*:
-![terminator_select.png](terminator_select.png "terminator_select.png")
+![Terminator_select.png](Terminator_select.png "Terminator_select.png")
 
 From: Simulink -\> Sinks -\> Terminator
 
@@ -207,7 +207,7 @@ To connect the blocks simply click and drag from the 'output arrow' on
 one block and drag it to the 'input arrow' of another block. Connect the
 blocks together: Counter -\> Slice -\> gpio as showing in digram below.
 
-![gpio_circuit_r2.png](gpio_circuit_r2.png "gpio_circuit_r2.png")
+![Gpio_circuit_r2.png](Gpio_circuit_r2.png "Gpio_circuit_r2.png")
 
 Remember to save your design often.
 
@@ -221,7 +221,7 @@ will be able to monitor the counter's current value too.
 By the end of this section, you will create a system that looks like
 this:
 
-![slice_circuit.png](slice_circuit.png "slice_circuit.png")
+![Slice_circuit.png](Slice_circuit.png "Slice_circuit.png")
 
 ### Add the software registers
 
@@ -258,12 +258,12 @@ For now, set the <i>sim_reg</i> port to constant one using a
 Simulink-type constant. Found in *Simulink -\> Sources*. This will
 enable the counter during simulations.
 
-![constant_select.png](constant_select.png "constant_select.png")
+![Constant_select.png](Constant_select.png "Constant_select.png")
 
 During simulation, we can monitor the counter's value using a scope
 (*Simulink -\> Sinks*):
 
-![scope_select.png](scope_select.png "scope_select.png")
+![Scope_select.png](Scope_select.png "Scope_select.png")
 
 ### Add the counter
 
@@ -273,7 +273,7 @@ library.
 
 Configure it with a reset and enable port as follows:
 
-![counter.png](counter.png "counter.png")
+![Counter.png](Counter.png "Counter.png")
 
 ### Add the slice blocks
 
@@ -290,9 +290,9 @@ The enable and reset ports of the counter require boolean values (which
 Simulink interprets differently from ordinary 1-bit unsigned numbers).
 Configure the slices as follows:
 
-Slice for enable: ![slice_en.png](slice_en.png "slice_en.png")
+Slice for enable: ![Slice_en.png](Slice_en.png "Slice_en.png")
 
-Slice for reset: ![slice_rst.png](slice_rst.png "slice_rst.png")
+Slice for reset: ![Slice_rst.png](Slice_rst.png "Slice_rst.png")
 
 ### Connect it all up
 
@@ -318,7 +318,7 @@ fixed-point (integer) notation, and this adder will be no different.
 
 We will calculate a+b=sum_a_b.
 
-![add_sub_circuit.png](add_sub_circuit.png "add_sub_circuit.png")
+![Add_sub_circuit.png](Add_sub_circuit.png "Add_sub_circuit.png")
 
 ### Add the software registers
 
@@ -337,7 +337,7 @@ and drag one onto your design. This block can optionally perform
 addition or subtraction. Let's leave it set at it's default, for
 addition.
 
-![add_sub_basic.png](add_sub_basic.png "add_sub_basic.png")
+![Add_sub_basic.png](Add_sub_basic.png "Add_sub_basic.png")
 
 The output register is 32 bits. If we add two 32 bit numbers, we will
 have 33 bits.
@@ -355,7 +355,7 @@ it for user-defined precision, unsigned 32 bits.
 Also, under overflow, set it to saturate. Now if we add two very large
 numbers, it will simply return 2^32 -1.
 
-![add_sub_output.png](add_sub_output.png "add_sub_output.png")
+![Add_sub_output.png](Add_sub_output.png "Add_sub_output.png")
 
 ### Add the scope and simulation inputs
 
@@ -367,7 +367,7 @@ of the simulation inputs to anything you like.
 
 Like this:
 
-![add_sub_circuit.png](add_sub_circuit.png "add_sub_circuit.png")
+![Add_sub_circuit.png](Add_sub_circuit.png "Add_sub_circuit.png")
 
 # Simulating
 
@@ -375,7 +375,7 @@ The design can be simulated with clock-for-clock accuracy directly from
 within Simulink. Set the number of clock cycles that you'd like to
 simulate and press the play button in the top toolbar.
 
-![simulate.png](simulate.png "simulate.png")
+![Simulate.png](Simulate.png "Simulate.png")
 
 You can watch the simulation progress in the status bar in the bottom
 right. It will complete in the blink of an eye for this small design
@@ -385,13 +385,13 @@ You can double-click on the scopes to see what the signals look like on
 those lines. For example, the one connected to the counter should look
 like this:
 
-![counter_sim.png](counter_sim.png "counter_sim.png")
+![Counter_sim.png](Counter_sim.png "Counter_sim.png")
 
 The one connected to your adder should return a constant, equal to the
 sum of the two numbers you entered. You might have to press the
 Autoscale button to scale the scope appropriately.
 
-![adder_sim.png](adder_sim.png "adder_sim.png")
+![Adder_sim.png](Adder_sim.png "Adder_sim.png")
 
 Once you have verified that that design functions as you'd like, you're
 ready to compile for the FPGA...

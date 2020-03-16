@@ -54,7 +54,7 @@ viewer.
 
 ### Comparison to built-in scope
 
-![gtkWave.png](gtkWave.png "gtkWave.png") ![scope.png](scope.png
+![GtkWave.png](GtkWave.png "GtkWave.png") ![scope.png](scope.png
 "scope.png") These screen shots illustrate the differences between
 gtkWave and the built-in Simulink scope.
 

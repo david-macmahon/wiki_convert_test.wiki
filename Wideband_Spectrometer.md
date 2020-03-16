@@ -169,7 +169,7 @@ things, referring the blockumentation as you go.
 
 ## [adc](adc "wikilink")
 
-![adc_4.1.png](adc_4.1.png "adc_4.1.png")
+![Adc_4.1.png](Adc_4.1.png "Adc_4.1.png")
 
 The first step to creating a frequency spectrum is to digitize the
 signal. This is done with an ADC – an Analogue to Digital Converter. In
@@ -426,7 +426,7 @@ Parsons and Andrew Martens.
 
 ## [power](power "wikilink")
 
-![power_4.4.png](power_4.4.png "power_4.4.png")
+![Power_4.4.png](Power_4.4.png "Power_4.4.png")
 
 The power block computes the power of a complex number. The power block
 typically has a latency of 5 and will compute the power of its input by
@@ -455,7 +455,7 @@ bitrate.
 
 ## quant
 
-![quant_4.5.png](quant_4.5.png "quant_4.5.png")
+![Quant_4.5.png](Quant_4.5.png "Quant_4.5.png")
 
 The quant0 was written by Jason Manley for this tutorial and is not part
 of the CASPER blockset. The block re-quantizes from 36.34 bits to 6.5
@@ -502,7 +502,7 @@ None.
 
 ## simple_bram_vacc
 
-![vacc_4.6.png](vacc_4.6.png "vacc_4.6.png")
+![Vacc_4.6.png](Vacc_4.6.png "Vacc_4.6.png")
 
 The simple_bram_vacc block is used in this design for vector
 accumulation. Vector growth is approximately 28 bits each second, so if
@@ -535,7 +535,7 @@ both.
 
 ## Even and Odd BRAMs
 
-![shared_bram_2012.png](shared_bram_2012.png "shared_bram_2012.png")
+![Shared_bram_2012.png](Shared_bram_2012.png "Shared_bram_2012.png")
 
 The final blocks, odd and even, are shared BRAMs, which we will read out
 the values of using the tut3.py

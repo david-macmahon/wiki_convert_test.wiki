@@ -57,7 +57,7 @@ Four Antenna Incoherent Packetized Beamformer Design File:
 The design uses four F-engines and eight X-engines to achieve the above
 mentioned specifications.
 
-![ia_bf1.JPG](ia_bf1.JPG "ia_bf1.JPG")
+![Ia_bf1.JPG](Ia_bf1.JPG "Ia_bf1.JPG")
 
 The design flow of the beamformer block is shown in the figure below.
 The design input is the spectral channel data received from the F-engine
@@ -66,7 +66,7 @@ integrated beam data over the 10GbE link. Each ROACH-1 board has two
 X-engines with 64 channels per X-engine. Hence a total of 8 X-engines (4
 ROACH-1 boards) are required to process a 512 spectral channels.
 
-![ia_bf2.JPG](ia_bf2.JPG "ia_bf2.JPG")
+![Ia_bf2.JPG](Ia_bf2.JPG "Ia_bf2.JPG")
 
 The integration time for the accumulation of beam data is derived from
 the sync input to the block. A data valid signal to the design ensures
@@ -81,29 +81,29 @@ between different X-engines. 3. Input data: 16 bit data.
 
 The input data has the following format:
 
-![ia_bf3.JPG](ia_bf3.JPG "ia_bf3.JPG")
+![Ia_bf3.JPG](Ia_bf3.JPG "Ia_bf3.JPG")
 
 Within the 16-bit data input, following is the format in which the data
 is packed:
 
-![ia_bf4.JPG](ia_bf4.JPG "ia_bf4.JPG")
+![Ia_bf4.JPG](Ia_bf4.JPG "Ia_bf4.JPG")
 
 The input data flow in the X-engine beamformer block is shown in the
 figure below
 
-![ia_bf5.JPG](ia_bf5.JPG "ia_bf5.JPG")
+![Ia_bf5.JPG](Ia_bf5.JPG "Ia_bf5.JPG")
 
 ### 10 GbE packetization
 
 Figure below shows the signals that are provided to the 10 GbE design
 block and their timing relationships.
 
-![ia_bf6.JPG](ia_bf6.JPG "ia_bf6.JPG")
+![Ia_bf6.JPG](Ia_bf6.JPG "Ia_bf6.JPG")
 
 The 10GbE block sends out a UDP Packet. The data format in the UDP
 packet is as shown in figure below
 
-![ia_bf7.JPG](ia_bf7.JPG "ia_bf7.JPG")
+![Ia_bf7.JPG](Ia_bf7.JPG "Ia_bf7.JPG")
 
 On a ROACH-1 board, there are two X-engines; therefore there are two
 Incoherent Beamformer subsystems.
@@ -155,23 +155,23 @@ processing of beam data to get pulsar profile.
 F-engine is given four inputs: 1) Sync 2) I (Polarisation 0 input) 3)
 Clock 4) Q (Polarisation 1 input)
 
-![ia_bf8.JPG](ia_bf8.JPG "ia_bf8.JPG")
+![Ia_bf8.JPG](Ia_bf8.JPG "Ia_bf8.JPG")
 
 2)10 GbE PORT CONNECTIONS OF X-ENGINE: Every ROACH board has four 10 GbE
 ports. In this test setup, the 10 GbE ports are configured as shown in
 the figure below:
 
-![ia_bf9.JPG](ia_bf9.JPG "ia_bf9.JPG")
+![Ia_bf9.JPG](Ia_bf9.JPG "Ia_bf9.JPG")
 
 3)CONNECTIONS BETWEEN F-ENGINE AND X-ENGINE: The connections between
 F-engine and X-engine are as shown in the following diagram:
 
-![ia_bf10.JPG](ia_bf10.JPG "ia_bf10.JPG")
+![Ia_bf10.JPG](Ia_bf10.JPG "Ia_bf10.JPG")
 
 4)CONNECTIONS FROM X-ENGINE TO CONTROL PC: The connection from the
 X-engines to control PC is via a 10GbE switch.
 
-![ia_bf11.JPG](ia_bf11.JPG "ia_bf11.JPG")
+![Ia_bf11.JPG](Ia_bf11.JPG "Ia_bf11.JPG")
 
 ## Data Acquisition
 
@@ -248,7 +248,7 @@ Connections: All 8 X-engines connected to control PC via 10GbE switch
 Input: Signal from noise generator passed through a low pass filter of
 200 Mhz. Output: GNU plot of the interleaved data from all X-engines
 
-![ia_bf12.JPG](ia_bf12.JPG "ia_bf12.JPG")
+![Ia_bf12.JPG](Ia_bf12.JPG "Ia_bf12.JPG")
 
 ### Pulsar test – First Light Results
 
@@ -259,7 +259,7 @@ msec) • Antennas used: 4 central square antennas used. • Sampling clock:
 • Beamformer Bandwidth: 400 MHz • RF Bandwidth: 32 MHz • Number of
 channels:512
 
-![ia_bf13.JPG](ia_bf13.JPG "ia_bf13.JPG")
+![Ia_bf13.JPG](Ia_bf13.JPG "Ia_bf13.JPG")
 
 400 MHz bandwidth @ L-Band – 400 MHz IA Beamformer • Date of
 observation: 27th November 2013. • Pulsar: B0329+54 • Antennas used: 4
@@ -267,7 +267,7 @@ central square antennas used. • Sampling clock:800MHz. • Integration
 time: 0.164 millisecond • Beamformer Bandwidth: 400 MHz • RF Bandwidth:
 400 MHz • Number of channels:512
 
-![ia_bf14.JPG](ia_bf14.JPG "ia_bf14.JPG")
+![Ia_bf14.JPG](Ia_bf14.JPG "Ia_bf14.JPG")
 
 ## Work in progress
 

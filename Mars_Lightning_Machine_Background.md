@@ -1,14 +1,14 @@
 # Kurtosis Definition
 
-![kurt_def.png‎](kurt_def.png‎ "kurt_def.png‎")
+![Kurt_def.png‎](Kurt_def.png‎ "Kurt_def.png‎")
 
 # Spectral Kurtosis Estimator
 
-DFT coefficients: ![kurt_dft.png‎](kurt_dft.png‎ "kurt_dft.png‎")
+DFT coefficients: ![Kurt_dft.png‎](Kurt_dft.png‎ "Kurt_dft.png‎")
 
-PSD: ![kurt_pwr.png‎](kurt_pwr.png‎ "kurt_pwr.png‎")
+PSD: ![Kurt_pwr.png‎](Kurt_pwr.png‎ "Kurt_pwr.png‎")
 
-Define: ![kurt_def.png‎](kurt_def.png‎ "kurt_def.png‎")
+Define: ![Kurt_def.png‎](Kurt_def.png‎ "Kurt_def.png‎")
 
 Spectral Kurtosis (SK) Estimator ![kurt_est.png‎](kurt_est.png‎
 "kurt_est.png‎")

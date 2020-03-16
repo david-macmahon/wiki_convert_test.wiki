@@ -32,7 +32,7 @@ VSC8484.
 
 The block diagram of the adapter module is as shown below –
 
-![sfp_memo_fig1.jpg](sfp_memo_fig1.jpg "sfp_memo_fig1.jpg")
+![Sfp_memo_fig1.jpg](Sfp_memo_fig1.jpg "Sfp_memo_fig1.jpg")
 
 PHY chip on the adapter board requires low jitter clock oscillator,
 regulated power supply, EEPROM and reset control circuit for its
@@ -57,7 +57,7 @@ The card is developed using CADSTAR design tool. The eight layers of
 board are divided into power and signals considering the signal
 integrity.
 
-![sfp_memo_fig2.jpg](sfp_memo_fig2.jpg "sfp_memo_fig2.jpg")
+![Sfp_memo_fig2.jpg](Sfp_memo_fig2.jpg "Sfp_memo_fig2.jpg")
 
 ## Power Consumption
 
@@ -103,4 +103,4 @@ For pricing or purchase related queries, please email:
 
 mtepl@vsnl.net ; purchase@bitmapper.com
 
-![sfp_memo_fig3.jpg](sfp_memo_fig3.jpg "sfp_memo_fig3.jpg")
+![Sfp_memo_fig3.jpg](Sfp_memo_fig3.jpg "Sfp_memo_fig3.jpg")

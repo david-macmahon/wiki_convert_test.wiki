@@ -9,4 +9,4 @@ very isotropic at the higher frequencies and appears localized to around
 filter around 1500Hz to bypass the whole RFI environment and access the
 clean band inbetween.
 
-![rfi_environment.png](rfi_environment.png "rfi_environment.png")
+![Rfi_environment.png](Rfi_environment.png "Rfi_environment.png")

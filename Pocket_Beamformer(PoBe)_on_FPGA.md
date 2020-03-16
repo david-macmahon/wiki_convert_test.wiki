@@ -47,7 +47,7 @@ digital system. The concept is to tap required outputs from PoCo and
 then process the beamforming algorithm. The diagram below shows the PoCo
 design chain (left) and the PoBe design chain (right).
 
-![pobe_block_dia.jpg](pobe_block_dia.jpg "pobe_block_dia.jpg")
+![Pobe_block_dia.jpg](Pobe_block_dia.jpg "Pobe_block_dia.jpg")
 
 The mathematical expression for two antenna incoherent beamforming
 is:
@@ -57,7 +57,7 @@ is:
 Similar logic is implemented on the ROACH. This is seen in the diagram
 below.
 
-![pobe_sysgen_blks.jpg](pobe_sysgen_blks.jpg "pobe_sysgen_blks.jpg")
+![Pobe_sysgen_blks.jpg](Pobe_sysgen_blks.jpg "Pobe_sysgen_blks.jpg")
 
 The following list defines each annotation: • ‘aa’ is channel
 V<sub>1</sub><sup>2</sup> (even) • ‘cc’ is channel
@@ -102,7 +102,7 @@ V<sub>1</sub><sup>2</sup>, V<sub>2</sub><sup>2</sup> and
 V<sub>1</sub><sup>2</sup>+ V<sub>2</sub><sup>2</sup>. Its design is as
 follows:
 
-![pobe_6k_packet.jpg](pobe_6k_packet.jpg "pobe_6k_packet.jpg")
+![Pobe_6k_packet.jpg](Pobe_6k_packet.jpg "Pobe_6k_packet.jpg")
 
 From the packet dimensions, it can be calculated that the packet size is
 64 x 768 = 49152 bits or 6144 bytes (32-bits per spectral channel).
@@ -116,7 +116,7 @@ V<sub>1</sub><sup>2</sup> and V<sub>2</sub><sup>2</sup>, individually,
 are not needed for beamforming. Hence, the following design has been
 implemented:
 
-![pobe_2k_packet.jpg](pobe_2k_packet.jpg "pobe_2k_packet.jpg")
+![Pobe_2k_packet.jpg](Pobe_2k_packet.jpg "Pobe_2k_packet.jpg")
 
 The advantage of smaller packet is the reduced integration time due to
 reduced data size. Moreover, it saves resources on the FPGA and also
@@ -172,14 +172,14 @@ beamformed output.
 1\. The plots below show the Pulsar Profile of the PoBe in comparison to
 the GSB (existing 32 MHz GMRT Software Back-end) for B0329+54:
 
-![pobe_B0329_54.jpg](pobe_B0329_54.jpg "pobe_B0329_54.jpg")
-![gsb_B0329_54.jpg](gsb_B0329_54.jpg "gsb_B0329_54.jpg")
+![Pobe_B0329_54.jpg](Pobe_B0329_54.jpg "Pobe_B0329_54.jpg")
+![Gsb_B0329_54.jpg](Gsb_B0329_54.jpg "Gsb_B0329_54.jpg")
 
 2\. The plots below show the Pulsar Profile of the PoBe in comparison to
 the GSB for B1133+16:
 
-![pobe_B1133_16.jpg](pobe_B1133_16.jpg "pobe_B1133_16.jpg")
-![gsb_B1133_16.jpg](gsb_B1133_16.jpg "gsb_B1133_16.jpg")
+![Pobe_B1133_16.jpg](Pobe_B1133_16.jpg "Pobe_B1133_16.jpg")
+![Gsb_B1133_16.jpg](Gsb_B1133_16.jpg "Gsb_B1133_16.jpg")
 
 ### Conclusion
 

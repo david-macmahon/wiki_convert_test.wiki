@@ -42,7 +42,7 @@ polynomial. An example of the LFSR for the polynomial x<sup>4</sup> +
 x<sup>3</sup> + 1 is shown below. Note that the addition sign in the
 polynomial is replaced by an XOR gate as it is a modulo-2 operation.
 
-![lfsr_example.png](lfsr_example.png "lfsr_example.png")
+![Lfsr_example.png](Lfsr_example.png "Lfsr_example.png")
 
 LFSRs usually provide a serial output bit-stream. As, we require a
 multi-bit random variable (8-bit) at the output, we either have to use
@@ -90,7 +90,7 @@ cross-correlation coefficient and the last sub-plot show the cross
 phase. As can be seen from the plots, the normalized cross correlation
 for the uncorrelated noise source pair is around 0.001.
 
-![dns_cross_corr.jpg](dns_cross_corr.jpg "dns_cross_corr.jpg")
+![Dns_cross_corr.jpg](Dns_cross_corr.jpg "Dns_cross_corr.jpg")
 
 ## Correlation Control
 
@@ -148,7 +148,7 @@ spectrometer. An analog noise source was used as an input. The spikes
 occur randomly when the design runs for a large period of time (~3
 hours).
 
-![debug_ana_ns.png](debug_ana_ns.png "debug_ana_ns.png")
+![Debug_ana_ns.png](Debug_ana_ns.png "Debug_ana_ns.png")
 
 The plot below shows the output of the same design when digital noise
 was integrated with it. The spikes in the spectrum show that the digital
@@ -156,7 +156,7 @@ noise source was faithfully able to reproduce the bug, like its analog
 counterpart. This example shows the effectiveness of digital noise
 source for debugging the designs.
 
-![debug_dns.png](debug_dns.png "debug_dns.png")
+![Debug_dns.png](Debug_dns.png "Debug_dns.png")
 
 ## Using the digital noise source
 

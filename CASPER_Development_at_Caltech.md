@@ -90,7 +90,7 @@ The LFF is currently running and feeding an iBOB spectrometer under
 remote control. The HFF will be running this week pending an additional
 cable installation. The tertiary mirror is currently fixed in place, but
 should be under computer control this week.
-![dss28vertex.jpg](dss28vertex.jpg "dss28vertex.jpg") *' July 22,
+![Dss28vertex.jpg](Dss28vertex.jpg "Dss28vertex.jpg") *' July 22,
 2008*': Working on capturing and decoding packets from BEE2 capture
 buffer. Started [Gigabit_NIC_Notes](Gigabit_NIC_Notes "wikilink") to
 document notes on what works well for getting data from BEE2 to PC.

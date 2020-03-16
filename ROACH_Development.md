@@ -45,9 +45,9 @@ and testing was completed in November 2008.
 A (tentative) first production version has been designed and is
 currently being manufactured and assembled.
 
-![roach_pcb_hires.jpg](roach_pcb_hires.jpg "roach_pcb_hires.jpg")
-![roach.jpg](roach.jpg "roach.jpg")
-![roach_chassis.jpg](roach_chassis.jpg "roach_chassis.jpg")
+![Roach_pcb_hires.jpg](Roach_pcb_hires.jpg "Roach_pcb_hires.jpg")
+![Roach.jpg](Roach.jpg "Roach.jpg")
+![Roach_chassis.jpg](Roach_chassis.jpg "Roach_chassis.jpg")
 
 ## Schematics
 

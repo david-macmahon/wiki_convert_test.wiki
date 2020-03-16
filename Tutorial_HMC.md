@@ -425,7 +425,7 @@ reorder BRAM while the write pointer starts from 0 again. This prevents
 the write and read pointers from clashing. This is essentially a bank
 swopping control mechanism.
 
-![hmc_reorder_bram.png](hmc_reorder_bram.png "hmc_reorder_bram.png")
+![Hmc_reorder_bram.png](Hmc_reorder_bram.png "Hmc_reorder_bram.png")
 
 ![hmc_reorder_logic.png](hmc_reorder_logic.png
 "hmc_reorder_logic.png")
@@ -531,7 +531,7 @@ within Simulink. Set the number of clock cycles that you'd like to
 simulate and press the play button in the top toolbar. I would suggest
 make it 3000 in order to see a few cycles.
 
-![simulate.png](simulate.png "simulate.png")
+![Simulate.png](Simulate.png "Simulate.png")
 
 You can watch the simulation progress in the status bar in the bottom
 right. It may take a minute or two to simulate 3000 clock cycles.

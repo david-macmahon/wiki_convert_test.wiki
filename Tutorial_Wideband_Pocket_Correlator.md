@@ -96,7 +96,7 @@ config blocks as before in Tutorial 1.
 
 ## System Generator and XSG Blocks
 
-![sysgen_xsg.png](sysgen_xsg.png "sysgen_xsg.png")
+![Sysgen_xsg.png](Sysgen_xsg.png "Sysgen_xsg.png")
 
 By now you should have used these blocks a number of times. Pull the
 <b>System Generator</b> block into your design from the Xilinx Blockset
@@ -111,7 +111,7 @@ clock\!
 
 ## Sync Generator
 
-![t4_sync_gen.png](t4_sync_gen.png "t4_sync_gen.png") The Sync
+![T4_sync_gen.png](T4_sync_gen.png "T4_sync_gen.png") The Sync
 Generator puts out a sync pulse which is used to synchronize the blocks
 in the design. See the CASPER memo on sync pulse generation for a
 detailed explanation.
@@ -127,7 +127,7 @@ numbers of antenna signals are being correlated.
 
 ## ADCs
 
-![t4_adcs_jbo.png](t4_adcs_jbo.png "t4_adcs_jbo.png") Connection of
+![T4_adcs_jbo.png](T4_adcs_jbo.png "T4_adcs_jbo.png") Connection of
 the ADCs is as in tutorial 3 except for the sync outputs. Here we OR all
 four outputs together to produce a sync pulse sampled at one quarter the
 rate of the ADC's sample clock. This is the simplest way of dealing with
@@ -160,13 +160,13 @@ inputs (noise, CW tones etc).
 
 <td width=500 align=center valign=top>
 
-![t4_sin_wave_set.png](t4_sin_wave_set.png "t4_sin_wave_set.png")
+![T4_sin_wave_set.png](T4_sin_wave_set.png "T4_sin_wave_set.png")
 
 </td>
 
 <td width=350 align=center valign=top>
 
-![t4_noise_set.png](t4_noise_set.png "t4_noise_set.png")
+![T4_noise_set.png](T4_noise_set.png "T4_noise_set.png")
 
 </td>
 
@@ -176,7 +176,7 @@ inputs (noise, CW tones etc).
 
 ## Control Register
 
-![t4_ctrl_reg_jbo.png](t4_ctrl_reg_jbo.png "t4_ctrl_reg_jbo.png")
+![T4_ctrl_reg_jbo.png](T4_ctrl_reg_jbo.png "T4_ctrl_reg_jbo.png")
 This part of the Simulink design sets up a software register which can
 be configured in software to control the correlator. Set the yellow
 software register's IO direction as from processor. You can find it in
@@ -220,7 +220,7 @@ create a subsystem with latching inputs.
 
 <td rowspan=2>
 
-![t4_status_report.png](t4_status_report.png "t4_status_report.png")
+![T4_status_report.png](T4_status_report.png "T4_status_report.png")
 
 </td>
 
@@ -261,7 +261,7 @@ FFT blocks to 4. ![t4_pfb_fft_jbo.png](t4_pfb_fft_jbo.png
 "t4_pfb_fft_jbo.png")
 
 Configure the PFB_FIR_generic blocks as shown below:
-![t4_pfb_set_jbo.png](t4_pfb_set_jbo.png "t4_pfb_set_jbo.png") There
+![T4_pfb_set_jbo.png](T4_pfb_set_jbo.png "T4_pfb_set_jbo.png") There
 is potential to overflow the first FFT stage if the input is periodic or
 signal levels are high as shifting inside the FFT is only performed
 after each butterfly stage calculation. For this reason, we recommend
@@ -270,13 +270,13 @@ casting any inputs up to 18 bits with the binary point at position 17
 bit to place the signal in one less than the most significant bits.
 
 The fft_wideband_real block should be configured as follows:
-![t4_fft_set_jbo.png](t4_fft_set_jbo.png "t4_fft_set_jbo.png") The
+![T4_fft_set_jbo.png](T4_fft_set_jbo.png "T4_fft_set_jbo.png") The
 Quantizer Subsystem is designed as seen below. The quantizer removes the
 bit growth that was introduced in the PFB and FFT. We can do this
 because we do not need the full dynamic range.
-![t4_quant_jbo.png](t4_quant_jbo.png "t4_quant_jbo.png") The top level
+![T4_quant_jbo.png](T4_quant_jbo.png "T4_quant_jbo.png") The top level
 view of the Quantizer Subsystem is as seen below.
-![t4_quant_top_lvl.png](t4_quant_top_lvl.png "t4_quant_top_lvl.png")
+![T4_quant_top_lvl.png](T4_quant_top_lvl.png "T4_quant_top_lvl.png")
 
 ## LEDs
 
@@ -303,7 +303,7 @@ actually see it (consider the case where a single ADC sample overflows;
 1/800MHz is 1.25 nS – much too short for the human eye to see) we add a
 negedge delay block which delays the negative edge of a block, thereby
 extending the positive pulse. A length of 2^23 gives about a 10ms pulse.
-![t4_leds_jbo.png](t4_leds_jbo.png "t4_leds_jbo.png")
+![T4_leds_jbo.png](T4_leds_jbo.png "T4_leds_jbo.png")
 
 ## ADC RMS
 
@@ -311,7 +311,7 @@ These blocks calculate the RMS values of the ADCs' input signals. We
 subsample the input stream by a factor of four and do a pseudo random
 selection of the parallel inputs to prevent false reporting of
 repetitive signals. This subsampled stream is squared and accumulated
-for 2^16 samples. ![t4_adc_rms.png](t4_adc_rms.png "t4_adc_rms.png")
+for 2^16 samples. ![T4_adc_rms.png](T4_adc_rms.png "T4_adc_rms.png")
 
 ## The MAC operation
 
@@ -323,7 +323,7 @@ engines which process serially).
 Two sets are used, one for the even channels and another for the odd
 channels. Accumulation for each antenna pair takes place in BRAM using
 the same simple vector accumulator used in tut3.
-![t4_mac_op_jbo.png](t4_mac_op_jbo.png "t4_mac_op_jbo.png") CONTROL:
+![T4_mac_op_jbo.png](T4_mac_op_jbo.png "T4_mac_op_jbo.png") CONTROL:
 
 The design starts by itself when the FPGA is programmed. The only
 control register inputs are for resetting counters and optionally

@@ -99,7 +99,7 @@ initially, and one to reset the user logic which may be used more often
 to restart the user part of the system. Construct reset circuitry as
 shown below.
 
-![tut2_rst.png](tut2_rst.png "tut2_rst.png")
+![Tut2_rst.png](Tut2_rst.png "Tut2_rst.png")
 
 ### Add a software register
 
@@ -230,7 +230,7 @@ of data as before. In simulation this allows us to limit the data rate
 to 50/200 \* 200MHz = 50MHz. Using these values in actual hardware would
 limit the data rate to (50/(8/10\*156.25)) = 4Gbps.
 
-![counter_jbo.png](counter_jbo.png "counter_jbo.png")
+![Counter_jbo.png](Counter_jbo.png "Counter_jbo.png")
 
 ## Finalise logic including counter to be used as data
 
@@ -243,7 +243,7 @@ indication to the 10Ge core that the final data word for the frame is
 being sent. This will trigger the core to begin transmission of the
 frame of data using the IP address and port number specified.
 
-![centre](full_logic_jbo.png "centre")
+![Centre](Full_logic_jbo.png "Centre")
 
 ## Receive blocks and logic
 
