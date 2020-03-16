@@ -90,7 +90,7 @@ frequency domain multiplexed (FDMUX).
   - 3\. Move the complexity and challenge of readout to room temperature
     electronics
 
-![Image:howtoreadout.jpg](howtoreadout.jpg "Image:howtoreadout.jpg")
+![Image:Howtoreadout.jpg](Howtoreadout.jpg "Image:Howtoreadout.jpg")
 
 The idea to readout all the MKID resonators is using IQ homodyne mixing,
 which is essentially a dual-phase lockin detection technique: One
@@ -113,8 +113,8 @@ readout to room temperature electronics system.
 
 ## Hardware Availability
 
-![Image:roach_adcdac_if.jpg](roach_adcdac_if.jpg
-"Image:roach_adcdac_if.jpg")
+![Image:Roach_adcdac_if.jpg](roach_adcdac_if.jpg
+"Image:Roach_adcdac_if.jpg")
 
 We use the open source reconfigurable open architecture computing
 hardware (ROACH) as a FPGA process board and developed our own DAC and
@@ -230,9 +230,9 @@ Feature of ADCDAC board:
 
   - External/OnBoard Power option
 
-![Image:adcdac.jpg](adcdac.jpg "Image:adcdac.jpg")
+![Image:Adcdac.jpg](Adcdac.jpg "Image:Adcdac.jpg")
 
-![Image:power.jpg](power.jpg "Image:power.jpg")
+![Image:Power.jpg](Power.jpg "Image:Power.jpg")
 
 ## Software Availability
 
@@ -243,7 +243,7 @@ point channelizer, 7500 Hz resolution and corresponding FIR filter, band
 selection, timestamp function etc on FPGA. The firmware running on FPGA
 can be divided into following parts:
 
-![Image:firmware.jpg](firmware.jpg "Image:firmware.jpg")
+![Image:Firmware.jpg](Firmware.jpg "Image:Firmware.jpg")
 
 1\) Comb Lookup Table Generation: The look up table for DAC are directly
 stored on ROACH's DRAM. And LUT is designed to have the same length or
@@ -333,7 +333,7 @@ firmware without any hardware change.
 
 ### DAQ Process
 
-![Image:daq.jpg](daq.jpg "Image:daq.jpg")
+![Image:Daq.jpg](Daq.jpg "Image:Daq.jpg")
 
 ## MUSIC Instrument DAQ and Bof source code
 

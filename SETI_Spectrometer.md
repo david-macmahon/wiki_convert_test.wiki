@@ -409,17 +409,17 @@ BEE setup:
 `  THR "thr_scale_p1_scale" 0x60 (96)`
 `  THR "thr_comp1_p1_lim" 0x19 (25)`
 
-![Image:hist_adc_Jul09.pdf](hist_adc_Jul09.pdf
-"Image:hist_adc_Jul09.pdf")
+![Image:Hist_adc_Jul09.pdf](hist_adc_Jul09.pdf
+"Image:Hist_adc_Jul09.pdf")
 
-![Image:hist_ddc_Jul09.pdf](hist_ddc_Jul09.pdf
-"Image:hist_ddc_Jul09.pdf")
+![Image:Hist_ddc_Jul09.pdf](hist_ddc_Jul09.pdf
+"Image:Hist_ddc_Jul09.pdf")
 
-![Image:hist_pfb_Jul09.pdf](hist_pfb_Jul09.pdf
-"Image:hist_pfb_Jul09.pdf")
+![Image:Hist_pfb_Jul09.pdf](hist_pfb_Jul09.pdf
+"Image:Hist_pfb_Jul09.pdf")
 
-![Image:hist_fft_Jul09.pdf](hist_fft_Jul09.pdf
-"Image:hist_fft_Jul09.pdf")
+![Image:Hist_fft_Jul09.pdf](hist_fft_Jul09.pdf
+"Image:Hist_fft_Jul09.pdf")
 
 ## JPL Deployment
 
