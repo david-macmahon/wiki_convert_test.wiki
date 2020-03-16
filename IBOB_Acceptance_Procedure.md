@@ -20,8 +20,7 @@
   - I disconnected the iADC for safety, turned out errors pop out as it
     showed.
 
-![IBOB080814_small.png](iBOB080814_small.png
-"IBOB080814_small.png")
+![IBOB080814_small.png](iBOB080814_small.png "IBOB080814_small.png")
 
 \-------------------------------------------------------------
 
