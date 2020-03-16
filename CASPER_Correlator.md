@@ -267,7 +267,7 @@ client. Busy debugging.
     engine. For additional beams, additional hardware can be
 added.
 
-![Correlator_beamformer_block_diagram.png](correlator_beamformer_block_diagram.png
+![Correlator_beamformer_block_diagram.png](Correlator_beamformer_block_diagram.png
 "Correlator_beamformer_block_diagram.png")
 
 ### High bandwidth design

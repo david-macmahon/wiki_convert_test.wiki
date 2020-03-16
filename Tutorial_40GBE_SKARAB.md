@@ -100,7 +100,7 @@ IP and port, these are configurable and in this case are set via
 software registers. These could also be set dynamically from the fabric
 as required.
 
-![tx_ip_port_registers.png](tx_ip_port_registers.png
+![Tx_ip_port_registers.png](Tx_ip_port_registers.png
 "tx_ip_port_registers.png")
 
 This is the start of the logic to build up our payload. The decimation

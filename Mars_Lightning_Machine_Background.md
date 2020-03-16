@@ -10,7 +10,7 @@ PSD: ![Kurt_pwr.png‎](Kurt_pwr.png‎ "Kurt_pwr.png‎")
 
 Define: ![Kurt_def.png‎](Kurt_def.png‎ "Kurt_def.png‎")
 
-Spectral Kurtosis (SK) Estimator ![kurt_est.png‎](kurt_est.png‎
+Spectral Kurtosis (SK) Estimator ![Kurt_est.png‎](Kurt_est.png‎
 "kurt_est.png‎")
 
 <center>

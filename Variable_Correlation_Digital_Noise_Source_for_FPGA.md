@@ -104,7 +104,7 @@ shown in the figure below. The fraction of common noise added to the
 other two noise sources would decide the amount of correlation at the
 output.
 
-![var_corr_block_dia.png](var_corr_block_dia.png
+![Var_corr_block_dia.png](Var_corr_block_dia.png
 "var_corr_block_dia.png")
 
 (Note: All the three noise sources are mutually uncorrelated.)
@@ -136,7 +136,7 @@ The first two subplots show the self-spectra of the two noise sources.
 The third sub-plot shows the normalized cross-correlation coefficient
 which is 0.2 and the last sub-plot show the cross phase.
 
-![corr_ctrl_dns_result.png](corr_ctrl_dns_result.png
+![Corr_ctrl_dns_result.png](Corr_ctrl_dns_result.png
 "corr_ctrl_dns_result.png")
 
 ## Debugging with the digital noise source

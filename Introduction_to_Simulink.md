@@ -90,7 +90,7 @@ conjuction with ADC boards, clock the FPGA off the ADC. For iADC and
 KATADC, this is 1/4 of sampling rate (ADCs demux internally). You need
 to use one of these clocks if you are using an ADC.
 
-![core_config_params.png](core_config_params.png
+![Core_config_params.png](Core_config_params.png
 "core_config_params.png")
 
 This will go off and configure the System Generator block which you
@@ -393,7 +393,7 @@ click gcs. To start the process, simply click Run XPS.
 Compile time is approximately 10 minutes. When complete, you should
 receive a popup box like this:
 
-![run_successfully_completed.png](run_successfully_completed.png
+![Run_successfully_completed.png](Run_successfully_completed.png
 "run_successfully_completed.png")
 
 # Programming the FPGA

@@ -145,10 +145,10 @@ tutorial although the design has the facility to do this hardware
 sync'ing.
 
 Set up the ADCs as follows and change the second ADC board's mask
-parameter to adc1... ![t4_adc_set.png](t4_adc_set.png
+parameter to adc1... ![T4_adc_set.png](T4_adc_set.png
 "t4_adc_set.png") Throughout this design, we use CASPER's bus_create
 and bus_expand blocks to simplify routing and make the design easier to
-follow. ![t4_concat_block.png](t4_concat_block.png
+follow. ![T4_concat_block.png](T4_concat_block.png
 "t4_concat_block.png") For the purposes of simulation, it can be useful
 to put simulation input signals into the ADCs. These blocks are pulse
 generators in the case of sync inputs and any analogue source for the RF
@@ -186,7 +186,7 @@ register is used only for simulation.
 The output of the software register goes to three slice blocks, which
 will pull out the individual parameters for use with configuration. The
 first slice block (top) is setup as follows:
-![t4_ctrl_slice_set.png](t4_ctrl_slice_set.png
+![T4_ctrl_slice_set.png](T4_ctrl_slice_set.png
 "t4_ctrl_slice_set.png") The slice block can be found under the Xilinx
 Blockset → Control Logic. The only change with the subsequent slice
 blocks is the Offset of the bottom bit. They are, from top to bottom,
@@ -213,7 +213,7 @@ create a subsystem with latching inputs.
 
 <td width=450 align=center>
 
-![t4_status_clip_jbo.png](t4_status_clip_jbo.png
+![T4_status_clip_jbo.png](T4_status_clip_jbo.png
 "t4_status_clip_jbo.png")
 
 </td>
@@ -257,7 +257,7 @@ save resources associated with control logic and PFB and FFT coefficient
 storage, the four independent filters are combined into a single
 simulink block. This is configured to process four independent data
 streams by setting the "number of inputs" parameter on the PFB_FIR and
-FFT blocks to 4. ![t4_pfb_fft_jbo.png](t4_pfb_fft_jbo.png
+FFT blocks to 4. ![T4_pfb_fft_jbo.png](T4_pfb_fft_jbo.png
 "t4_pfb_fft_jbo.png")
 
 Configure the PFB_FIR_generic blocks as shown below:
@@ -402,8 +402,8 @@ poco_plot_auto.py
 This script grabs auto-correlations from the brams and plots them. Since
 there are 4 inputs, 2 for each ADC there are 4 plots. Some plots will be
 random if there is no noise source or tone being inputted into ADC. Ie
-plots 3 and 4. ![t4_plot_auto.png](t4_plot_auto.png
+plots 3 and 4. ![T4_plot_auto.png](T4_plot_auto.png
 "t4_plot_auto.png") poco_plot_cross.py This script grabs
 cross-correlations from the brams and plots them. This plotshows the
-cross-correlation of AB. ![t4_plot_cross.png](t4_plot_cross.png
+cross-correlation of AB. ![T4_plot_cross.png](T4_plot_cross.png
 "t4_plot_cross.png")

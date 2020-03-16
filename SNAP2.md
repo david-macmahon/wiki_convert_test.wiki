@@ -27,7 +27,7 @@ link](https://casper.berkeley.edu/wiki/images/6/62/SNAP2_Doc.pdf))
 **Update May 2016**: The first prototypes of the SNAP2 board have been
 assembled\! Pending testing by the Institute of Automation, one of these
 will be sent to Berkeley for integration into the CASPER toolflow.
-Photos below... ![SNAP2 board](snap2.jpg "SNAP2 board")
+Photos below... ![SNAP2 board](Snap2.jpg "SNAP2 board")
 
-![SNAP2 board with QSFP+extender card](snap2-qsfp.jpg
+![SNAP2 board with QSFP+extender card](Snap2-qsfp.jpg
 "SNAP2 board with QSFP+extender card")

@@ -214,7 +214,7 @@ outputs are 8.7 bit.
 
 ## [pfb_fir_real](pfb_fir_real "wikilink")
 
-![pfb_fir_real_2012.png](pfb_fir_real_2012.png
+![Pfb_fir_real_2012.png](Pfb_fir_real_2012.png
 "pfb_fir_real_2012.png")
 
 There are two main blocks required for a polyphase filter bank. The

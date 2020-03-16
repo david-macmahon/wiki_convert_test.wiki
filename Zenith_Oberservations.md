@@ -7,8 +7,8 @@ particularly bad at both ends but even the center region is not clean.
 After flagging most of the prominent features, Fig 2 is the resultant
 bandshape. RFI environment looks similar towards zenith also.
 
-![zenith_rfi_bandpass.png](zenith_rfi_bandpass.png
+![Zenith_rfi_bandpass.png](Zenith_rfi_bandpass.png
 "zenith_rfi_bandpass.png")
 
-![zenith_rfi_flagged.png](zenith_rfi_flagged.png
+![Zenith_rfi_flagged.png](Zenith_rfi_flagged.png
 "zenith_rfi_flagged.png")

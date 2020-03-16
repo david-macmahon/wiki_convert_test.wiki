@@ -14,7 +14,7 @@ leakage. This is graphically depicted in the figure below. For a more
 detailed background on the PFB technique, see the [PFB
 memo](The_Polyphase_Filter_Bank_Technique "wikilink").
 
-![memo_pfb_polyphase.png](memo_pfb_polyphase.png
+![Memo_pfb_polyphase.png](Memo_pfb_polyphase.png
 "memo_pfb_polyphase.png")
 
 The basic code flow is depicted below:

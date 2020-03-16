@@ -136,5 +136,5 @@ continue to be updated as new registrations are submitted.
 
 ### Conference Photo
 
-![workshop2014_group.jpg](workshop2014_group.jpg
+![Workshop2014_group.jpg](Workshop2014_group.jpg
 "workshop2014_group.jpg")

@@ -25,7 +25,7 @@
 
 <li style="display: inline-block;">
 
-![zoom_all_files_combined_on_1st_2nd_connection_pulse.png](zoom_all_files_combined_on_1st_2nd_connection_pulse.png
+![Zoom_all_files_combined_on_1st_2nd_connection_pulse.png](Zoom_all_files_combined_on_1st_2nd_connection_pulse.png
 "zoom_all_files_combined_on_1st_2nd_connection_pulse.png")
 
 </li>
@@ -34,7 +34,7 @@
 
 <li style="display: inline-block;">
 
-![zoom_all_files_combined_on_2nd-3rd_file_connection_pulse.png](zoom_all_files_combined_on_2nd-3rd_file_connection_pulse.png
+![Zoom_all_files_combined_on_2nd-3rd_file_connection_pulse.png](Zoom_all_files_combined_on_2nd-3rd_file_connection_pulse.png
 "zoom_all_files_combined_on_2nd-3rd_file_connection_pulse.png")
 
 </li>
@@ -43,7 +43,7 @@
 
 <li style="display: inline-block;">
 
-![pulse_test_snapshot_spectrum.png](pulse_test_snapshot_spectrum.png
+![Pulse_test_snapshot_spectrum.png](Pulse_test_snapshot_spectrum.png
 "pulse_test_snapshot_spectrum.png")
 
 </li>

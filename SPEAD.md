@@ -55,11 +55,11 @@ document for display and reference.
 Creating *ItemDescriptor*s to define 3 variables for transmission using
 SPEAD-64-40.
 
-![spead_itemdescriptor_transmit.png](spead_itemdescriptor_transmit.png
+![Spead_itemdescriptor_transmit.png](Spead_itemdescriptor_transmit.png
 "spead_itemdescriptor_transmit.png")
 
 Once an *Item* has been described, data packet transmission can begin.
 In Step 3 of this example we use ridiculously small packets to
 demonstrate fragmentation.
-![spead_itemdescriptor_data.png](spead_itemdescriptor_data.png
+![Spead_itemdescriptor_data.png](Spead_itemdescriptor_data.png
 "spead_itemdescriptor_data.png")

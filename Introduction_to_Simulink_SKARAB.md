@@ -236,9 +236,9 @@ control) to enable dataflow to the FPGA fabric. Set it to *To Processor*
 on the second one (counter value) to enable dataflow from the FPGA
 fabric. Set both registers to a bitwidth of 32 bits.
 
-![cnt_ctrl_sw_reg_config_r2.png](cnt_ctrl_sw_reg_config_r2.png
+![Cnt_ctrl_sw_reg_config_r2.png](Cnt_ctrl_sw_reg_config_r2.png
 "cnt_ctrl_sw_reg_config_r2.png")
-![cnt_val_sw_reg_config_r2.png](cnt_val_sw_reg_config_r2.png
+![Cnt_val_sw_reg_config_r2.png](Cnt_val_sw_reg_config_r2.png
 "cnt_val_sw_reg_config_r2.png")
 
 Rename the registers to something sensible, as these names are mapped to
@@ -306,7 +306,7 @@ could do this with the counter too, but it's not a good idea with the
 software registers, because otherwise you wouldn't know how to address
 them when looking at your diagram.
 
-![hide_block_name_new.png](hide_block_name_new.png
+![Hide_block_name_new.png](Hide_block_name_new.png
 "hide_block_name_new.png")
 
 ## Adder

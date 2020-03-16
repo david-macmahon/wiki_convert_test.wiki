@@ -113,7 +113,7 @@ readout to room temperature electronics system.
 
 ## Hardware Availability
 
-![Roach_adcdac_if.jpg](roach_adcdac_if.jpg
+![Roach_adcdac_if.jpg](Roach_adcdac_if.jpg
 "Roach_adcdac_if.jpg")
 
 We use the open source reconfigurable open architecture computing

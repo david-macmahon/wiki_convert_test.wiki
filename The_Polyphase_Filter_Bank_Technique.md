@@ -47,13 +47,13 @@ increase in cost.
 Spectrometers and correlators are typical beneficiaries of the PFB
 technique.
 
-![memo_pfb_singlebinresponse.png](memo_pfb_singlebinresponse.png
+![Memo_pfb_singlebinresponse.png](Memo_pfb_singlebinresponse.png
 "memo_pfb_singlebinresponse.png")
 
 ## The Math Behind the PFB
 
 The DFT of a sequence of values *x(n)*, sampled at a rate
-*f<sub>s</sub>*, is defined as ![memo_pfb_eq_1.png](memo_pfb_eq_1.png
+*f<sub>s</sub>*, is defined as ![Memo_pfb_eq_1.png](Memo_pfb_eq_1.png
 "memo_pfb_eq_1.png") where, for the purpose of this memo, *x(n)* is a
 time series and *X(k)* is in the frequency domain. From this definition
 it is clear that the DFT operates on a *finite* length *N* of time
@@ -94,7 +94,7 @@ of length *N* each, and added point-by-point. This array is then passed
 to a regular DFT routine to get an *N*-point transform that exhibits
 less leakage. This method is presented graphically in Figure 3.
 
-![memo_pfb_polyphase.png](memo_pfb_polyphase.png
+![Memo_pfb_polyphase.png](Memo_pfb_polyphase.png
 "memo_pfb_polyphase.png")
 
 The weighting/windowing can be thought of as a filtering process in

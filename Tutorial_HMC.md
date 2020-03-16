@@ -179,7 +179,7 @@ hmc read counter, write counter and hmc out counter all represent the
 same instant in time. Construct reset and control circuitry as shown
 below.
 
-![hmc_software_reg_cntrl.png](hmc_software_reg_cntrl.png
+![Hmc_software_reg_cntrl.png](Hmc_software_reg_cntrl.png
 "hmc_software_reg_cntrl.png")
 
 ### Add a software register
@@ -326,7 +326,7 @@ display. This step is optional, but you are welcome to try it.
 The dotted red lines indicates where it interfaces with the HMC write
 and read control functionality in the section above.
 
-![hmc_data_rate_cntrl.png](hmc_data_rate_cntrl.png
+![Hmc_data_rate_cntrl.png](Hmc_data_rate_cntrl.png
 "hmc_data_rate_cntrl.png")
 
 ## Add HMC and associated registers for error monitoring
@@ -354,7 +354,7 @@ From blocks and name them as shown below.
 Link 2 is not used, so the outputs can be terminated, as shown below.
 Add the terminator block from Simulink-\>Sinks
 
-![hmc_yellow_block_bp.png](hmc_yellow_block_bp.png
+![Hmc_yellow_block_bp.png](Hmc_yellow_block_bp.png
 "hmc_yellow_block_bp.png")
 
 ### Add registers to provide HMC status monitoring
@@ -427,7 +427,7 @@ swopping control mechanism.
 
 ![Hmc_reorder_bram.png](Hmc_reorder_bram.png "Hmc_reorder_bram.png")
 
-![hmc_reorder_logic.png](hmc_reorder_logic.png
+![Hmc_reorder_logic.png](Hmc_reorder_logic.png
 "hmc_reorder_logic.png")
 
 ## Buffers to capture HMC write, HMC read and HMC reordered read data
@@ -444,7 +444,7 @@ Bitfield snapshot blocks are a standard way of capturing snapshots of
 data in the CASPER tool-set. A bitfield snap block contains a single
 shared BRAM allowing capture of 128-bit words.
 
-![hmc_snap_blocks_dc.png](hmc_snap_blocks_dc.png
+![Hmc_snap_blocks_dc.png](Hmc_snap_blocks_dc.png
 "hmc_snap_blocks_dc.png")
 
 The ctrl register in a snap block allows control of the capture. The
@@ -513,7 +513,7 @@ reset the counters in the design. This is located in CASPER DSP Blockset
 It should look as follows when you have added all the relevant
 registers:
 
-![hmc_gen_debug_status_monitoring.png](hmc_gen_debug_status_monitoring.png
+![Hmc_gen_debug_status_monitoring.png](Hmc_gen_debug_status_monitoring.png
 "hmc_gen_debug_status_monitoring.png")
 
 You should now have a complete Simulink design. Compare it with the

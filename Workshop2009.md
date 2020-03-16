@@ -5,7 +5,7 @@ closed.
 
 ![Ct_waterfront_slack12_flickr.jpg‎](Ct_waterfront_slack12_flickr.jpg‎
 "Ct_waterfront_slack12_flickr.jpg‎")
-![atlantic_imbizo_venue.jpg](atlantic_imbizo_venue.jpg
+![Atlantic_imbizo_venue.jpg](Atlantic_imbizo_venue.jpg
 "atlantic_imbizo_venue.jpg")
 
 # What to expect

@@ -105,7 +105,7 @@ block when the output is fed back to the input. Connect the 'Assert'
 block at the output of the register and double click and set the output
 data type to Unsigned 1_0 (1 bit, binary point 0).
 
-![ns_tut_assert_add.png](ns_tut_assert_add.png
+![Ns_tut_assert_add.png](Ns_tut_assert_add.png
 "ns_tut_assert_add.png")
 
 As we are designing for an 18-bit polynomial, we would require a bank of
@@ -119,10 +119,10 @@ register banks.
 
 Label your design as shown below -
 
-![ns_tut_add_outputs.png](ns_tut_add_outputs.png
+![Ns_tut_add_outputs.png](Ns_tut_add_outputs.png
 "ns_tut_add_outputs.png")
 
-![ns_tut_add_outputs2.png](ns_tut_add_outputs2.png
+![Ns_tut_add_outputs2.png](Ns_tut_add_outputs2.png
 "ns_tut_add_outputs2.png")
 
 ## Leap Forward Logic
@@ -153,7 +153,7 @@ for reset.
 Create a subsystem for this LFSR block (by selecting the entire logic
 and using right click to 'Create Subsystem'.
 
-![ns_tut_lfsr_subsystem.png](ns_tut_lfsr_subsystem.png
+![Ns_tut_lfsr_subsystem.png](Ns_tut_lfsr_subsystem.png
 "ns_tut_lfsr_subsystem.png")
 
 Make sure to include In1 and Out1 blocks to assign ports to the
@@ -164,7 +164,7 @@ first tab on the left column to add a new field in the table. Go to the
 The variable would be set to 'seed' and Type to 'edit' and tick the
 'Evaluate' and 'Tunable' field.
 
-![ns_tut_mask_editor.png](ns_tut_mask_editor.png
+![Ns_tut_mask_editor.png](Ns_tut_mask_editor.png
 "ns_tut_mask_editor.png")
 
 Now go to the initialization tab in the same window. In the field Dialog
@@ -174,7 +174,7 @@ the following line -
 \[s1 s2 s3 s4 s5 s6 s7 s8 s9 s10 s11 s12 s13 s14 s15 s16 s17 s18\] =
 seed_value(seed);
 
-![ns_tut_mask_editor_init.png](ns_tut_mask_editor_init.png
+![Ns_tut_mask_editor_init.png](Ns_tut_mask_editor_init.png
 "ns_tut_mask_editor_init.png")
 
 Steps mentioned above provide the seed value to the LFSR. This would be
@@ -219,7 +219,7 @@ mux of 5 inputs with output type Unsigned 8_0.
 
 The next setup should resemble the figure below:
 
-![lfsr_and_addertree.png](lfsr_and_addertree.png
+![Lfsr_and_addertree.png](Lfsr_and_addertree.png
 "lfsr_and_addertree.png")
 
 Note: Don't forget to provide input and output ports (In1 and Out1)
@@ -244,7 +244,7 @@ with seed1 to seed14.
 Now double click the Noise Source subsystem and add random numbers as
 shown in the snapshot below -
 
-![ns_tut_seed_values.png](ns_tut_seed_values.png
+![Ns_tut_seed_values.png](Ns_tut_seed_values.png
 "ns_tut_seed_values.png")
 
 # Adding software registers & snap block
@@ -331,7 +331,7 @@ below:
 The output after adding two LFSRs (mux_sel set to 1) (uniform number
 generators) should be as shown in the figure:
 
-![add_two_uniforms_dns.png](add_two_uniforms_dns.png
+![Add_two_uniforms_dns.png](Add_two_uniforms_dns.png
 "add_two_uniforms_dns.png")
 
 # Conclusion

@@ -123,9 +123,9 @@ tools.
 
 [media:roach2_knight_rider.mpg](media:roach2_knight_rider.mpg "wikilink")
 ![Roach2_0_top.jpg](Roach2_0_top.jpg "Roach2_0_top.jpg")
-![roach2_at_night_0.jpg](roach2_at_night_0.jpg
+![Roach2_at_night_0.jpg](Roach2_at_night_0.jpg
 "roach2_at_night_0.jpg")
-![roach2_at_night_1.jpg](roach2_at_night_1.jpg
+![Roach2_at_night_1.jpg](Roach2_at_night_1.jpg
 "roach2_at_night_1.jpg")
 
 ## Documentation

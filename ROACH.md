@@ -124,7 +124,7 @@ A free PADS PCB viewer is available from
 The details about development progression have been moved to its own
 dedicated page: [ROACH Development](ROACH_Development "wikilink").
 
-![roach_with_iadcs_on_bench.jpg](roach_with_iadcs_on_bench.jpg
+![Roach_with_iadcs_on_bench.jpg](Roach_with_iadcs_on_bench.jpg
 "roach_with_iadcs_on_bench.jpg")
 ![Roach_in_1.3U_atx_case.jpg](Roach_in_1.3U_atx_case.jpg
 "Roach_in_1.3U_atx_case.jpg")

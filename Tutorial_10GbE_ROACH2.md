@@ -120,7 +120,7 @@ the output to make the cnt_rst signal, and bit 1 to make the core_rst
 signal. You can check the example ROACH2 design to see how to do this.
 For SNAP, you can configure the register as follows:
 
-![tut2_rst_mask_params.png](tut2_rst_mask_params.png
+![Tut2_rst_mask_params.png](Tut2_rst_mask_params.png
 "tut2_rst_mask_params.png")
 
 ### Add Goto blocks
@@ -262,10 +262,10 @@ stream, or counting the number of packets sent and received are all
 supported, as long as you turn on the appropriate functionality in the
 10GbE yellow block. The settings we'll use are --
 
-![gbe_core_0_params.png](gbe_core_0_params.png
+![Gbe_core_0_params.png](Gbe_core_0_params.png
 "gbe_core_0_params.png")
 
-![gbe_core_0_debug_params.png](gbe_core_0_debug_params.png
+![Gbe_core_0_debug_params.png](Gbe_core_0_debug_params.png
 "gbe_core_0_debug_params.png")
 
 You can see how to use these functions in the software that accompanies
