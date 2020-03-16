@@ -90,7 +90,7 @@ frequency domain multiplexed (FDMUX).
   - 3\. Move the complexity and challenge of readout to room temperature
     electronics
 
-![Image:Howtoreadout.jpg](Howtoreadout.jpg "Image:Howtoreadout.jpg")
+![Howtoreadout.jpg](Howtoreadout.jpg "Howtoreadout.jpg")
 
 The idea to readout all the MKID resonators is using IQ homodyne mixing,
 which is essentially a dual-phase lockin detection technique: One
@@ -104,17 +104,17 @@ digitize and analyze. Aside the HEMT and MKID itself, there is no other
 cryogenic components, which bring the complexity and challenge of
 readout to room temperature electronics system.
 
-![Image:Overview_full_system.jpg](Overview_full_system.jpg
-"Image:Overview_full_system.jpg")
+![Overview_full_system.jpg](Overview_full_system.jpg
+"Overview_full_system.jpg")
 
 ### summary of the Readout electronics performance
 
-![Image:Resultall.jpg](Resultall.jpg "Image:Resultall.jpg")
+![Resultall.jpg](Resultall.jpg "Resultall.jpg")
 
 ## Hardware Availability
 
-![Image:Roach_adcdac_if.jpg](roach_adcdac_if.jpg
-"Image:Roach_adcdac_if.jpg")
+![Roach_adcdac_if.jpg](roach_adcdac_if.jpg
+"Roach_adcdac_if.jpg")
 
 We use the open source reconfigurable open architecture computing
 hardware (ROACH) as a FPGA process board and developed our own DAC and
@@ -204,9 +204,9 @@ Function of IF boards:
 
   - 6\. Control to use External LO or External Clock.
 
-![Image:IF_part1.jpg](IF_part1.jpg "Image:IF_part1.jpg")
+![IF_part1.jpg](IF_part1.jpg "IF_part1.jpg")
 
-![Image:IF_part2.jpg](IF_part2.jpg "Image:IF_part2.jpg")
+![IF_part2.jpg](IF_part2.jpg "IF_part2.jpg")
 
 ### ADC DAC Board
 
@@ -230,9 +230,9 @@ Feature of ADCDAC board:
 
   - External/OnBoard Power option
 
-![Image:Adcdac.jpg](Adcdac.jpg "Image:Adcdac.jpg")
+![Adcdac.jpg](Adcdac.jpg "Adcdac.jpg")
 
-![Image:Power.jpg](Power.jpg "Image:Power.jpg")
+![Power.jpg](Power.jpg "Power.jpg")
 
 ## Software Availability
 
@@ -243,7 +243,7 @@ point channelizer, 7500 Hz resolution and corresponding FIR filter, band
 selection, timestamp function etc on FPGA. The firmware running on FPGA
 can be divided into following parts:
 
-![Image:Firmware.jpg](Firmware.jpg "Image:Firmware.jpg")
+![Firmware.jpg](Firmware.jpg "Firmware.jpg")
 
 1\) Comb Lookup Table Generation: The look up table for DAC are directly
 stored on ROACH's DRAM. And LUT is designed to have the same length or
@@ -333,7 +333,7 @@ firmware without any hardware change.
 
 ### DAQ Process
 
-![Image:Daq.jpg](Daq.jpg "Image:Daq.jpg")
+![Daq.jpg](Daq.jpg "Daq.jpg")
 
 ## MUSIC Instrument DAQ and Bof source code
 

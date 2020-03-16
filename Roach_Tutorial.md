@@ -38,13 +38,13 @@ System Blockset**, **CASPER DSP Blockset**, **GAVRT_BLOCKSET**, and
 
 1\. Create a new model:
 
-![Image:Roach_tutorial_image1.png](Roach_tutorial_image1.png
-"Image:Roach_tutorial_image1.png")
+![Roach_tutorial_image1.png](Roach_tutorial_image1.png
+"Roach_tutorial_image1.png")
 
 2\. Select **Xilinx Blockset**:
 
-![Image:Roach_tutorial_image2.png](Roach_tutorial_image2.png
-"Image:Roach_tutorial_image2.png")
+![Roach_tutorial_image2.png](Roach_tutorial_image2.png
+"Roach_tutorial_image2.png")
 
 3\. Add 1 instance of **Counter** and 1 instance of **System Generator**
 \<br\\\> 4. Double-click on Counter
@@ -56,21 +56,21 @@ System Blockset**, **CASPER DSP Blockset**, **GAVRT_BLOCKSET**, and
 
 You should have a design that looks like this:
 
-![Image:Roach_tutorial_image3.png](Roach_tutorial_image3.png
-"Image:Roach_tutorial_image3.png")
+![Roach_tutorial_image3.png](Roach_tutorial_image3.png
+"Roach_tutorial_image3.png")
 
 5\. It is a good time to save this new design. In this tutorial, we will
 call it "testborph".
 6\. Now, select **BEE_XPS System Blockset**:
 
-![Image:Roach_tutorial_image4.png](Roach_tutorial_image4.png
-"Image:Roach_tutorial_image4.png")
+![Roach_tutorial_image4.png](Roach_tutorial_image4.png
+"Roach_tutorial_image4.png")
 
 7\. Add 1 instance of **XSG core config** and 2 instances of **software
 register**:
 
-![Image:Roach_tutorial_image5.png](Roach_tutorial_image5.png
-"Image:Roach_tutorial_image5.png")
+![Roach_tutorial_image5.png](Roach_tutorial_image5.png
+"Roach_tutorial_image5.png")
 
 Name the instance of **sofware register** on the left of Counter as
 **cnt_en**, while naming the other instance as **cnt_val**. \<br\\\>
@@ -87,13 +87,13 @@ from the Xilinx Blockset. Add an instance of **Slice** from the Xilinx
 Blockset to our design, connecting it between the **cnt_en** software
 register and the counter.
 
-![Image:Roach_tutorial_image6.png](Roach_tutorial_image6.png
-"Image:Roach_tutorial_image6.png")
+![Roach_tutorial_image6.png](Roach_tutorial_image6.png
+"Roach_tutorial_image6.png")
 
 10\. Double-click on the newly added Slice block to set it's parameter:
 
-![Image:Roach_tutorial_image7.png](Roach_tutorial_image7.png
-"Image:Roach_tutorial_image7.png")
+![Roach_tutorial_image7.png](Roach_tutorial_image7.png
+"Roach_tutorial_image7.png")
 
 11\. In order to generate a BOF file from this Simulink design using our
 Matlab Simulink System Generator EDK (MSSGE) flow, we will need to add
@@ -106,8 +106,8 @@ and **Sources** respectively. If you don't intend to simulate your
 design in Simulink, simply connect a constant block to the input of any
 software register. You now have a design that looks like this:
 
-![Image:Roach_tutorial_image8.png](Roach_tutorial_image8.png
-"Image:Roach_tutorial_image8.png")
+![Roach_tutorial_image8.png](Roach_tutorial_image8.png
+"Roach_tutorial_image8.png")
 
 12\. Save your work. You now have a fully functional design that is
 ready to be run on ROACH
@@ -122,8 +122,8 @@ on ROACH, select **ROACH:sx95t** or **ROACH:lx110t** depending on the
 FPGA you're using. Selecting XST for synthesis tool is sufficient for
 most designs.
 
-![Image:Roach_tutorial_image9.png](Roach_tutorial_image9.png
-"Image:Roach_tutorial_image9.png")
+![Roach_tutorial_image9.png](Roach_tutorial_image9.png
+"Roach_tutorial_image9.png")
 
 2\. Once that's done, click OK and save your work.\<br\\\> 3. Now, go to
 the Matlab prompt, and type bee_xps:
@@ -132,8 +132,8 @@ the Matlab prompt, and type bee_xps:
 
 4\. You should see a new window pops up like this:
 
-![Image:Roach_tutorial_image10.png](Roach_tutorial_image10.png
-"Image:Roach_tutorial_image10.png")
+![Roach_tutorial_image10.png](Roach_tutorial_image10.png
+"Roach_tutorial_image10.png")
 
 5\. Make sure the name showing on the top of this new window corresponds
 to the design you want to generate your BOF file. (If it is not, click

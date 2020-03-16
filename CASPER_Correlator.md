@@ -52,8 +52,8 @@ operation:[Media:packetized_correlator_signal_flow.pdf](Media:packetized_correla
 The following diagram illustrates the system interconnect and outlines
 the basic operations of each engine:
 
-![Image:Correlator_block_diagram.png](Correlator_block_diagram.png
-"Image:Correlator_block_diagram.png")
+![Correlator_block_diagram.png](Correlator_block_diagram.png
+"Correlator_block_diagram.png")
 
 ## Software and Firmware
 
@@ -267,8 +267,8 @@ client. Busy debugging.
     engine. For additional beams, additional hardware can be
 added.
 
-![Image:Correlator_beamformer_block_diagram.png](correlator_beamformer_block_diagram.png
-"Image:Correlator_beamformer_block_diagram.png")
+![Correlator_beamformer_block_diagram.png](correlator_beamformer_block_diagram.png
+"Correlator_beamformer_block_diagram.png")
 
 ### High bandwidth design
 

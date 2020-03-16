@@ -130,14 +130,14 @@ PCB.
 
 ## Production Prototype
 
-![Image:1.3U_Enclosure_Front.JPG](1.3U_Enclosure_Front.JPG
-"Image:1.3U_Enclosure_Front.JPG")
+![1.3U_Enclosure_Front.JPG](1.3U_Enclosure_Front.JPG
+"1.3U_Enclosure_Front.JPG")
 
-![Image:1.3U_Enclosure_Rear.JPG](1.3U_Enclosure_Rear.JPG
-"Image:1.3U_Enclosure_Rear.JPG")
+![1.3U_Enclosure_Rear.JPG](1.3U_Enclosure_Rear.JPG
+"1.3U_Enclosure_Rear.JPG")
 
-![Image:1.3U_Enclosure_Top.JPG](1.3U_Enclosure_Top.JPG
-"Image:1.3U_Enclosure_Top.JPG")
+![1.3U_Enclosure_Top.JPG](1.3U_Enclosure_Top.JPG
+"1.3U_Enclosure_Top.JPG")
 
 ## 3D model CAD Drawings
 

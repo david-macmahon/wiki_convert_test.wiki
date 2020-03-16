@@ -50,8 +50,8 @@ on connector **J18**, which is also a convenient place to probe the ATX
 power nets. J18 follows the ATX standard pinout, as shown from a
 top-down view with J18 on the right-hand side of the board:
 
-![Image:ROACH_ATX_Power.png](ROACH_ATX_Power.png
-"Image:ROACH_ATX_Power.png")
+![ROACH_ATX_Power.png](ROACH_ATX_Power.png
+"ROACH_ATX_Power.png")
 
 ### On-board power system
 

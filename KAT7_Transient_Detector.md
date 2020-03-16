@@ -4,8 +4,8 @@ a transient detector. We aim to do this entirely in software.
 # System Architecture
 
 The following diagram illustrates the proposed interconnect:
-![Image:Kat7_transient_detection.png](Kat7_transient_detection.png
-"Image:Kat7_transient_detection.png")
+![Kat7_transient_detection.png](Kat7_transient_detection.png
+"Kat7_transient_detection.png")
 
 # KAT-7 interface considerations
 

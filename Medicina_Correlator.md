@@ -14,8 +14,8 @@ This page details installation and configuration procedures.
 
 ### Numbering convention
 
-![Image:NC reference pnt detail.jpg](NC_reference_pnt_detail.jpg
-"Image:NC reference pnt detail.jpg")
+![NC reference pnt detail.jpg](NC_reference_pnt_detail.jpg
+"NC reference pnt detail.jpg")
 
 The following table details numbering convention and current
 interconnect.

@@ -37,8 +37,8 @@ behavior.
 
 ## Block Diagram
 
-![Image:Asic_spectrometer_bloack_diagram.png](Asic_spectrometer_bloack_diagram.png
-"Image:Asic_spectrometer_bloack_diagram.png")
+![Asic_spectrometer_bloack_diagram.png](Asic_spectrometer_bloack_diagram.png
+"Asic_spectrometer_bloack_diagram.png")
 
 ## Testing
 

@@ -2,7 +2,7 @@ The ROACH architecture can be broken down into 3 major and relatively
 independent subsystems. A ROACH board consists primarily of the FPGA
 subsystem, the PowerPC subsystem, and the monitor/management subsystem.
 
-![Image:Roach.png](Roach.png "Image:Roach.png")
+![Roach.png](Roach.png "Roach.png")
 
 ## Monitor/Mangement Subsystem
 

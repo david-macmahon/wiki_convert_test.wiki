@@ -348,8 +348,8 @@ X engine. This will be completed in 2011.
 The following diagram illustrates KAT-7's proposed Digital Backend
 architecture:
 
-![Image:KAT-7_architecture.png](KAT-7_architecture.png
-"Image:KAT-7_architecture.png")
+![KAT-7_architecture.png](KAT-7_architecture.png
+"KAT-7_architecture.png")
 
 ### MeerKAT
 

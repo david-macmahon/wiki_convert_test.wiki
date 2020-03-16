@@ -298,8 +298,8 @@ that the intended performance goals are met.
 ## Block Diagram
 
 This diagram needs to be replaced with an updated one.
-![Image:Asic_spectrometer_bloack_diagram.png](Asic_spectrometer_bloack_diagram.png
-"Image:Asic_spectrometer_bloack_diagram.png")
+![Asic_spectrometer_bloack_diagram.png](Asic_spectrometer_bloack_diagram.png
+"Asic_spectrometer_bloack_diagram.png")
 
 ## Testing
 

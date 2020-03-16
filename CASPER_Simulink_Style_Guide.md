@@ -40,8 +40,8 @@ Yellow blocks represent interfaces to the outside world.
 ## Example
 
 Consider the following example:
-![Image:Simulink_example.png](Simulink_example.png
-"Image:Simulink_example.png")
+![Simulink_example.png](Simulink_example.png
+"Simulink_example.png")
 
   - Notice how the delays' and counter's names are hidden to neaten the
     diagram, and yet no information has been lost.

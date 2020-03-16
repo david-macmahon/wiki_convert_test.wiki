@@ -37,10 +37,10 @@ better timing results, even with the same total latency.
 
 The following implementation **did not** meet a 350MHz time constraint
 on ROACH with SX95T-1:
-![Image:Bus_pipeline_direct.png](Bus_pipeline_direct.png
-"Image:Bus_pipeline_direct.png")
+![Bus_pipeline_direct.png](Bus_pipeline_direct.png
+"Bus_pipeline_direct.png")
 
 The following (supposedly equivalent) implementation **did** meet the
 same timing constraint:
-![Image:Bus_pipeline_bitsliced.png](Bus_pipeline_bitsliced.png
-"Image:Bus_pipeline_bitsliced.png")
+![Bus_pipeline_bitsliced.png](Bus_pipeline_bitsliced.png
+"Bus_pipeline_bitsliced.png")

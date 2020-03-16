@@ -17,8 +17,8 @@ Shelton, Mark Wagner, Galen Watts, Dan Werthimer
 
 ## Block Diagram
 
-![Image:Gbtspec-blockdiagram.png](Gbtspec-blockdiagram.png
-"Image:Gbtspec-blockdiagram.png")
+![Gbtspec-blockdiagram.png](Gbtspec-blockdiagram.png
+"Gbtspec-blockdiagram.png")
 
 ## Software
 
